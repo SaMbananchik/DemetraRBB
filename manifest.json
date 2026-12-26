@@ -1,13 +1,13 @@
 {
   "stable": {
     "version": "2.4.2",
-    "patchZipUrl": "https://github.com/SaMbananchik/DemetraRBB/releases/download/v2.4.1/DemetraRBB_v2.4.2_Patch.zip",
+    "patchZipUrl": "https://github.com/SaMbananchik/DemetraRBB/releases/download/v2.4.2/DemetraRBB_v2.4.2_Patch.zip",
     "fullProjectZipUrl": "https://github.com/SaMbananchik/DemetraRBB/releases/download/v2.4.2/DemetraRBB_v2.4.2_FullProject.zip",
-    "notes": "Исправлено 1-клик сплошное синее выделение текста (#2563EB + белый текст) в командах и HEX + плавный ввод HEX."
+    "notes": "Автоматический фикс минуса в localScale при компиляции, гарантированно видимое синее выделение текста (#2563EB), вырез дверей/окон в стене в 1 клик, шум цвета и 3D-размеры выделенного (Alt+Shift+M)."
   },
   "beta": {
     "version": "2.4.2",
-    "patchZipUrl": "https://github.com/SaMbananchik/DemetraRBB/releases/download/v2.4.1/DemetraRBB_v2.4.2_Patch.zip",
+    "patchZipUrl": "https://github.com/SaMbananchik/DemetraRBB/releases/download/v2.4.2/DemetraRBB_v2.4.2_Patch.zip",
     "fullProjectZipUrl": "https://github.com/SaMbananchik/DemetraRBB/releases/download/v2.4.2/DemetraRBB_v2.4.2_FullProject.zip",
     "notes": "Бета-канал (сейчас совпадает со Stable v2.4.2)."
   },

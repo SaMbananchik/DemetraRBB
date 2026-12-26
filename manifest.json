@@ -1,19 +1,22 @@
 {
   "stable": {
     "version": "2.4.0",
-    "zipUrl": "https://github.com/ТВОЙ_НИК/DemetraRBB/releases/download/v2.4.0/DemetraRBB_v2.4.0.zip",
-    "notes": "Добавлен автообновлятор и синее выделение текста в командах"
+    "patchZipUrl": "https://github.com/SaMbananchik/DemetraRBB/releases/download/v2.4.0/DemetraRBB_v2.4.0_Patch.zip",
+    "fullProjectZipUrl": "https://github.com/SaMbananchik/DemetraRBB/releases/download/v2.4.0/DemetraRBB_v2.4.0_FullProject.zip",
+    "notes": "1-клик синее выделение текста (#2563EB), встроенный автообновлятор через GitHub, бэкап/откат и Рубильник куратора."
   },
   "beta": {
-    "version": "2.4.1-beta",
-    "zipUrl": "https://github.com/ТВОЙ_НИК/DemetraRBB/releases/download/v2.4.1-beta/DemetraRBB_v2.4.1.zip",
-    "notes": "Тест новых фишек для куратора"
+    "version": "2.4.0",
+    "patchZipUrl": "https://github.com/SaMbananchik/DemetraRBB/releases/download/v2.4.0/DemetraRBB_v2.4.0_Patch.zip",
+    "fullProjectZipUrl": "https://github.com/SaMbananchik/DemetraRBB/releases/download/v2.4.0/DemetraRBB_v2.4.0_FullProject.zip",
+    "notes": "Бета-канал (сейчас совпадает со Stable v2.4.0)."
   },
-  "announcement": "Билдеры, обновитесь до 2.4.0 перед сдачей карт!",
+  "announcement": "",
   "flags": {
     "cosmicSlider": true,
-    "curatorAutoFix": true,
+    "hoverFx": true,
     "welcomeHtml": true,
+    "curatorAutoFix": true,
     "experimentalTools": false
   }
 }

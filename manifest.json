@@ -1,17 +1,17 @@
 {
   "stable": {
-    "version": "2.4.3",
-    "patchZipUrl": "https://github.com/SaMbananchik/DemetraRBB/releases/download/v2.4.3/DemetraRBB_v2.4.3_Patch.zip",
-    "fullProjectZipUrl": "https://github.com/SaMbananchik/DemetraRBB/releases/download/v2.4.3/DemetraRBB_v2.4.3_FullProject.zip",
-    "notes": "Фикс 404 в автообновляторе (HttpWebRequest + 302 редиректы GitHub), разрез куба на N частей, авто-плинтус/карниз и быстрая палитра цветов SCP:SL."
+    "version": "2.5.0",
+    "patchZipUrl": "https://github.com/SaMbananchik/DemetraRBB/releases/download/v2.5.0/DemetraRBB_v2.5.0_Patch.zip",
+    "fullProjectZipUrl": "https://github.com/SaMbananchik/DemetraRBB/releases/download/v2.5.0/DemetraRBB_v2.5.0_FullProject.zip",
+    "notes": "Убраны жёсткие лимиты (максимумы) при компиляции, 100% видимое синее выделение текста (#2563EB), авто-конвертация числовых ItemType (13 -> GunCOM15), фикс SLKind.Cube, фикс 404 в автообновляторе, разрез куба, авто-плинтус и палитра SCP:SL."
   },
   "beta": {
-    "version": "2.4.3",
-    "patchZipUrl": "https://github.com/SaMbananchik/DemetraRBB/releases/download/v2.4.3/DemetraRBB_v2.4.3_Patch.zip",
-    "fullProjectZipUrl": "https://github.com/SaMbananchik/DemetraRBB/releases/download/v2.4.3/DemetraRBB_v2.4.3_FullProject.zip",
-    "notes": "Бета-канал (сейчас совпадает со Stable v2.4.3)."
+    "version": "2.5.0",
+    "patchZipUrl": "https://github.com/SaMbananchik/DemetraRBB/releases/download/v2.5.0/DemetraRBB_v2.5.0_Patch.zip",
+    "fullProjectZipUrl": "https://github.com/SaMbananchik/DemetraRBB/releases/download/v2.5.0/DemetraRBB_v2.5.0_FullProject.zip",
+    "notes": "Бета-канал (сейчас совпадает со Stable v2.5.0)."
   },
-  "announcement": "Обновитесь до v2.4.3 вручную (Patch.zip) один раз — в ней починен автообновлятор (404), и дальше всё будет ставиться в 1 клик!",
+  "announcement": "Вышла v2.5.0: убраны лимиты компиляции, починено синее выделение текста, авто-фикс Pickup ID и автообновлятор!",
   "flags": {
     "cosmicSlider": true,
     "hoverFx": true,

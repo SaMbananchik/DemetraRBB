@@ -1,15 +1,15 @@
 {
   "stable": {
-    "version": "2.4.1",
-    "patchZipUrl": "https://github.com/SaMbananchik/DemetraRBB/releases/download/v2.4.1/DemetraRBB_v2.4.1_Patch.zip",
-    "fullProjectZipUrl": "https://github.com/SaMbananchik/DemetraRBB/releases/download/v2.4.1/DemetraRBB_v2.4.1_FullProject.zip",
+    "version": "2.4.2",
+    "patchZipUrl": "https://github.com/SaMbananchik/DemetraRBB/releases/download/v2.4.1/DemetraRBB_v2.4.2_Patch.zip",
+    "fullProjectZipUrl": "https://github.com/SaMbananchik/DemetraRBB/releases/download/v2.4.2/DemetraRBB_v2.4.2_FullProject.zip",
     "notes": "Исправлено 1-клик сплошное синее выделение текста (#2563EB + белый текст) в командах и HEX + плавный ввод HEX."
   },
   "beta": {
-    "version": "2.4.1",
-    "patchZipUrl": "https://github.com/SaMbananchik/DemetraRBB/releases/download/v2.4.1/DemetraRBB_v2.4.1_Patch.zip",
-    "fullProjectZipUrl": "https://github.com/SaMbananchik/DemetraRBB/releases/download/v2.4.1/DemetraRBB_v2.4.1_FullProject.zip",
-    "notes": "Бета-канал (сейчас совпадает со Stable v2.4.1)."
+    "version": "2.4.2",
+    "patchZipUrl": "https://github.com/SaMbananchik/DemetraRBB/releases/download/v2.4.1/DemetraRBB_v2.4.2_Patch.zip",
+    "fullProjectZipUrl": "https://github.com/SaMbananchik/DemetraRBB/releases/download/v2.4.2/DemetraRBB_v2.4.2_FullProject.zip",
+    "notes": "Бета-канал (сейчас совпадает со Stable v2.4.2)."
   },
   "announcement": "",
   "flags": {
